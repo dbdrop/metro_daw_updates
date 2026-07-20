@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/dbdrop/metro_daw_updates/releases/download/v1.0.2/Metro-DAW-Setup-1.0.2-x64.exe",
-  "sha256": "f3c76cceb83c718feae4e9e8d39b229b5dcc6cd05a5b5588f08b4d4b740f6329",
-  "notes": "Metro DAW 1.0.2 adds a public verified update channel, ASIO, native crash reporting, MIDI input hardening, and the Studio Assistant."
+  "version": "1.0.3",
+  "url": "https://github.com/dbdrop/metro_daw_updates/releases/download/v1.0.3/Metro-DAW-Setup-1.0.3-x64.exe",
+  "sha256": "2a9f1e0e562a0392bd11b78d33b145ca5b454d7e2c52f4e1d58634ed3d21f4dd",
+  "notes": "Metro DAW 1.0.3 adds audio asset playback and inventory, track bounce versions, strict mute isolation, safer ASIO switching with immediate device persistence, and verified BugSnag crash delivery."
 }
